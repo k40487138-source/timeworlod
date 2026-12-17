@@ -1,0 +1,8 @@
+<button onclick="myFunction()">Показать время</button>
+
+<script>
+  function myFunction() {
+    let time = new Date().toLocaleTimeString(); // Получаем время
+    alert("Сейчас на часах: " + time);         // Выводим в окошке
+  }
+</script>
